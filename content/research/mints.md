@@ -39,6 +39,9 @@ links:
     -
         label: "DOI"
         url: "https://doi.org/10.1145/3828611.3845650"
+    -
+        label: "Code"
+        url: "https://github.com/em-yu/mints"
 ---
 
-Code and more details coming soon :)
+More details coming soon :)
