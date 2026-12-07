@@ -44,4 +44,4 @@ links:
         url: "https://github.com/em-yu/mints"
 ---
 
-More details coming soon :)
+{{< figure src="/media/papers/mints-intro.gif" caption="" width="700">}}
